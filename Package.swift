@@ -32,13 +32,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "RaptiveAdsSDK",
-            url: "https://raptive-maa-packages-development.s3.us-east-1.amazonaws.com/ios/releases/1.3.0/RaptiveAdsSDK-1.3.0.xcframework.zip",
-            checksum: "e164658ffd94149daaebd3c498878251f95d669a49078a63647a678eaa4e0e41"
+            url: "https://raptive-maa-packages-development.s3.us-east-1.amazonaws.com/ios/releases/1.4.0/RaptiveAdsSDK-1.4.0.xcframework.zip",
+            checksum: "0eb503936d3df4b5c7e597a862d560cc62450ad43ee71a54f61d933d9717cfea"
         ),
         .binaryTarget(
             name: "PrebidMobileOMSDK",
-            url: "https://raptive-maa-packages-development.s3.us-east-1.amazonaws.com/ios/releases/1.3.0/OMSDK_Prebidorg-1.3.0.xcframework.zip",
-            checksum: "deea612bd3ede00804f34261accf7351c3224ff87368a814b13081498063e8df"
+            url: "https://raptive-maa-packages-development.s3.us-east-1.amazonaws.com/ios/releases/1.4.0/OMSDK_Prebidorg-1.4.0.xcframework.zip",
+            checksum: "20b9f944afc7b117f87b7b46ff4816621ed285e71e0f70bf870cff7690460530"
         ),
         .binaryTarget(
             name: "ConfiantSDK",
